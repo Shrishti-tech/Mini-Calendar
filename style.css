@@ -1,0 +1,117 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+}
+
+.calendar{
+    width:350px;
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(15px);
+    border-radius:20px;
+    padding:20px;
+    color:white;
+    box-shadow:0 10px 40px rgba(0,0,0,0.3);
+}
+
+.calendar-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.calendar-header h2{
+    font-size:20px;
+    font-weight:600;
+}
+
+.calendar-header button{
+    width:40px;
+    height:40px;
+    border:none;
+    border-radius:10px;
+    background:rgba(255,255,255,0.1);
+    color:white;
+    cursor:pointer;
+    font-size:18px;
+    transition:.3s;
+}
+
+.calendar-header button:hover{
+    background:#3b82f6;
+    transform:scale(1.1);
+}
+
+.weekdays,
+.calendar-days{
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+    gap:6px;
+}
+
+.weekdays{
+    margin-bottom:10px;
+}
+
+.weekdays div{
+    text-align:center;
+    font-size:13px;
+    color:#94a3b8;
+    font-weight:500;
+}
+
+.day{
+    height:42px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    border-radius:10px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.day:hover{
+    background:rgba(255,255,255,0.12);
+}
+
+.today{
+    background:#3b82f6;
+    font-weight:600;
+}
+
+.selected{
+    background:#22c55e !important;
+    color:white;
+    font-weight:600;
+}
+
+.empty{
+    visibility:hidden;
+}
+
+.footer{
+    margin-top:20px;
+    text-align:center;
+}
+
+.footer p{
+    color:#94a3b8;
+    font-size:14px;
+}
+
+.footer h3{
+    margin-top:6px;
+    font-size:16px;
+}
